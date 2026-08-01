@@ -54,6 +54,10 @@ Diagnostic logs are stored at:
 %LOCALAPPDATA%\Schedule1AutoClicker\logs\Schedule1AutoClicker.log
 ```
 
+## Security
+
+Please review [SECURITY.md](SECURITY.md) before reporting a security issue. Vulnerabilities should be reported privately rather than through public issues.
+
 ## Disclaimer
 
 Use this utility responsibly and at your own risk. Schedule I and its logo are properties of TVGS. This is an unofficial fan-made utility and is not affiliated with or endorsed by TVGS.
